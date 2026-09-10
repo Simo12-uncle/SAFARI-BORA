@@ -1,0 +1,6 @@
+{
+  "name": "Safari Bora Kenya Tours & Travel",
+  "description": "Modern responsive tourism and safari booking website with PayHero M-Pesa payments and administrative content management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
